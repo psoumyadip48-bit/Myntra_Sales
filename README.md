@@ -1,3 +1,3 @@
 # Myntra_Sales
 
-This is Python Sales Analysis Project
+This is a Python Sales Analysis Project
